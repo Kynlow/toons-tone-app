@@ -1,0 +1,104 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="styles.css" />
+		<title>Toon Tone App</title>
+	</head>
+	<body>
+		<header></header>
+		<main>
+			<h1>Quelle est la couleur de</h1>
+			<h2><span id="toon-name">Sponge Bob</span> ?</h2>
+			<section class="toon">
+				<div id="toon-color" class="toon-overlay">
+					<img
+						id="toon-img"
+						class="toon-img"
+						src="assets/question-mark.webp"
+						alt="question-mark"
+					/>
+				</div>
+				<form>
+					<input
+						id="hue"
+						name="hue"
+						type="range"
+						min="0"
+						max="360"
+						value="0"
+						
+					/>
+					<input
+						id="saturation"
+						name="saturation"
+						type="range"
+						min="0"
+						max="100"
+						value="100"
+						
+					/>
+					<input
+						id="lightness"
+						name="lightness"
+						type="range"
+						min="0"
+						max="100"
+						value="100"
+						
+					/>
+					<div id="color" class="color">
+						<div id="color-display" class="color-display inactive">
+							<div id="color-user-container" class="color-result">
+								<h4>Your Score</h4>
+								<h3 id="color-user"></h3>
+								<h2 id="color-score"></h2>
+								<h3 id="score-sentence"></h3>
+							</div>
+							<div id="color-answer-container" class="color-result">
+								<h4>Answer</h4>
+								<h3 id="color-answer"></h3>
+							</div>
+						</div>
+						<button id="color-btn" class="color-btn" type="submit">
+							<svg
+								xmlns="http://www.w3.org/2000/svg"
+								fill="currentColor"
+								width="32px"
+								height="32px"
+								viewBox="0 0 24 24"
+							>
+								<title>Validate</title>
+								<path
+									d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"
+								/>
+							</svg>
+						</button>
+						<button id="next-btn" class="color-btn inactive" type="button">
+							<svg
+								xmlns="http://www.w3.org/2000/svg"
+								fill="currentColor"
+								width="32px"
+								height="32px"
+								viewBox="0 0 24 24"
+							>
+								<title>Next</title>
+								<path
+									d="M4,10V14H13L9.5,17.5L11.92,19.92L19.84,12L11.92,4.08L9.5,6.5L13,10H4Z"
+								/>
+							</svg>
+						</button>
+					</div>
+				</form>
+			</section>
+		</main>
+		<script src="app.js"></script>
+	</body>
+</html>
